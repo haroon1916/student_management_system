@@ -1,0 +1,60 @@
+<h1>Student Management</h1>
+
+
+<form id="studentForm">
+
+<input type="text" id="studentId" placeholder="Student ID" required>
+
+<input type="text" id="studentName" placeholder="Student Name" required>
+
+<input type="text" id="studentClass" placeholder="Class" required>
+
+<input type="number" id="studentAge" placeholder="Age" required>
+
+<input type="number" id="studentmarks" placeholder="marks" required>
+
+<button type="button" onclick="addStudent()">
+Add Student
+</button>
+
+</form>
+<input type="text"
+       id="searchInput"
+       onkeyup="searchStudent()"
+       placeholder="Search Student..."
+       class="search-box">
+
+<br><br>
+
+<table border="1">
+<thead>
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Class</th>
+<th>Age</th>
+<th>marks
+</th>
+<th>Action</th>
+</tr>
+</thead>
+
+<tbody id="studentTable">
+</tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+
+<p>
+Yahan aap students add aur manage kar sakte hain.
+</p>
+
+<!-- Form yahan se start hoga -->
+
+<p>
+Yahan aap naye students add kar sakte hain aur existing
+student records ko manage kar sakte hain.
+</p>
+<img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1200" alt="Students">

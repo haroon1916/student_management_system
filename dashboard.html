@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+    <div class="logo">SMS</div>
+
+    <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="students.html">Students</a></li>
+        <li><a href="dashboard.html">Dashboard</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<section class="dashboard-hero">
+    <h1>Student Dashboard</h1>
+    <p>Manage and monitor student records efficiently.</p>
+</section>
+
+<section class="dashboard-cards">
+
+    <div class="card">
+        <h2>Total Students</h2>
+        <h1 id="totalStudents">0</h1>
+    </div>
+
+    <div class="card">
+        <h2>Courses</h2>
+        <h1>20+</h1>
+    </div>
+
+    <div class="card">
+        <h2>Teachers</h2>
+        <h1>50+</h1>
+    </div>
+
+</section>
+
+<section class="dashboard-image">
+    <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1200"
+    alt="Dashboard">
+</section>
+
+<footer>
+    <p>© 2026 Student Management System | Developed by Haroon Khan</p>
+</footer>
+
+<script>
+let students = JSON.parse(localStorage.getItem("students")) || [];
+document.getElementById("totalStudents").innerText = students.length;
+</script>
+
+</body>
+</html>

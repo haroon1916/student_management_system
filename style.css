@@ -1,0 +1,177 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+background:#f4f7fc;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:15px 50px;
+background:#0d6efd;
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:white;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+}
+
+nav ul li{
+margin-left:20px;
+}
+
+nav ul li a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.hero{
+display:flex;
+justify-content:center;
+align-items:center;
+padding:80px;
+gap:50px;
+}
+
+.content{
+max-width:500px;
+}
+
+.content h1{
+font-size:50px;
+margin-bottom:20px;
+}
+
+.content p{
+font-size:18px;
+margin-bottom:20px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#0d6efd;
+color:white;
+text-decoration:none;
+border-radius:8px;
+}
+
+.image img{
+width:500px;
+border-radius:15px;
+}
+
+.features{
+display:flex;
+justify-content:center;
+gap:20px;
+padding:50px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,.1);
+width:250px;
+text-align:center;
+}
+
+footer{
+text-align:center;
+padding:20px;
+background:#0d6efd;
+color:white;
+margin-top:50px;
+}
+.page-image{
+    width:100%;
+    max-width:800px;
+    display:block;
+    margin:20px auto;
+    border-radius:15px;
+}
+.hero{
+    position:relative;
+    text-align:center;
+}
+
+.hero img{
+    width:100%;
+    height:500px;
+    object-fit:cover;
+}
+
+.hero-text{
+    position:absolute;
+    top:50%;
+    left:50%;
+    transform:translate(-50%,-50%);
+    color:white;
+}
+
+.hero-text h1{
+    font-size:50px;
+    margin-bottom:10px;
+}
+
+.hero-text p{
+    font-size:20px;
+}
+.dashboard-hero{
+    text-align:center;
+    padding:60px 20px;
+    background:#2563eb;
+    color:white;
+}
+
+.dashboard-cards{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    padding:50px;
+    flex-wrap:wrap;
+}
+
+.dashboard-cards .card{
+    width:250px;
+    text-align:center;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,.1);
+}
+
+.dashboard-image{
+    text-align:center;
+    padding:30px;
+}
+
+.dashboard-image img{
+    width:80%;
+    border-radius:15px;
+}
+.student-section{
+    max-width:1100px;
+    margin:auto;
+    padding:30px;
+}
+
+#searchInput{
+    width:100%;
+    padding:12px;
+    margin:20px 0;
+}
